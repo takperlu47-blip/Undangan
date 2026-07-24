@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Halal Bihalal & Pengajian Akbar 1447 H</title>
+  
+  <!-- Google Fonts: Amiri & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Audio Background -->
+  <audio id="bg-audio" loop src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3"></audio>
+
+  <!-- Floating Audio Player Widget -->
+  <div id="audio-widget" class="audio-widget hidden">
+    <button id="btn-toggle-audio" class="btn-audio">
+      <i data-lucide="music"></i>
+    </button>
+    <span class="audio-title">Instrumental Syahdu</span>
+  </div>
+
+  <!-- Floating CMS Admin Toggle Button -->
+  <button id="btn-open-cms" class="btn-cms-toggle">
+    <i data-lucide="sliders"></i>
+    <span>CMS Admin</span>
+  </button>
+
+  <!-- HERO COVER SECTION -->
+  <section class="hero-section">
+    <div class="hero-bg-overlay" id="hero-bg-img"></div>
+    <div class="hero-dark-mask"></div>
+
+    <!-- 3 Header Logos -->
+    <header class="logos-header">
+      <div class="logo-item">
+        <div class="logo-wrapper">
+          <img id="logo-1" src="https://images.unsplash.com/photo-1590076175571-4b5459efb08c?w=120&auto=format&fit=crop&q=80" alt="Logo Yayasan" />
+        </div>
+        <span class="logo-caption">Yayasan</span>
+      </div>
+
+      <div class="logo-item">
+        <div class="logo-wrapper main-logo">
+          <img id="logo-2" src="https://images.unsplash.com/photo-1564769625905-50e93615e769?w=120&auto=format&fit=crop&q=80" alt="Logo Utama" />
+        </div>
+        <span class="logo-caption highlight">Panitia Utama</span>
+      </div>
+
+      <div class="logo-item">
+        <div class="logo-wrapper">
+          <img id="logo-3" src="https://images.unsplash.com/photo-1519817650390-64a93db51149?w=120&auto=format&fit=crop&q=80" alt="Logo Majelis" />
+        </div>
+        <span class="logo-caption">Majelis</span>
+      </div>
+    </header>
+
+    <!-- Hero Content -->
+    <main class="hero-body">
+      <div id="display-basmallah" class="arabic-basmallah">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+      </div>
+      <p class="quran-quote">
+        "Wahai orang-orang yang beriman, bertakwalah kepada Allah dan sambunglah tali silaturahmi di antara kamu."
+      </p>
+
+      <span class="badge-tag">Undangan Resmi</span>
+      <h1 id="display-title" class="hero-title">
+        HALAL BIHALAL & PENGAJIAN AKBAR
+      </h1>
+      <p id="display-subtitle" class="hero-subtitle">
+        Menjalin Silaturahmi, Mempererat Ukhuwah Islamiyah Menggapai Ridho Illahi
+      </p>
+
+      <button id="btn-open-invitation" class="btn-primary">
+        <i data-lucide="mail-open"></i>
+        <span>Buka Undangan</span>
+      </button>
+    </main>
+
+    <footer class="hero-footer">
+      <div class="footer-line"></div>
+      <span>1447 H / 2026 M</span>
+    </footer>
+  </section>
+
+  <!-- MAIN INVITATION CONTENT (Tergembok sampai tombol diklik) -->
+  <div id="main-content" class="main-content hidden">
+
+    <!-- COUNTDOWN TIMER -->
+    <section class="section-container text-center">
+      <div class="badge-tag">
+        <i data-lucide="clock"></i>
+        <span>Menuju Hari H Acara</span>
+      </div>
+
+      <div class="countdown-grid">
+        <div class="glass-card countdown-card">
+          <span id="cd-days" class="countdown-value">00</span>
+          <span class="countdown-label">Hari</span>
+        </div>
+        <div class="glass-card countdown-card">
+          <span id="cd-hours" class="countdown-value">00</span>
+          <span class="countdown-label">Jam</span>
+        </div>
+        <div class="glass-card countdown-card">
+          <span id="cd-minutes" class="countdown-value">00</span>
+          <span class="countdown-label">Menit</span>
+        </div>
+        <div class="glass-card countdown-card">
+          <span id="cd-seconds" class="countdown-value">00</span>
+          <span class="countdown-label">Detik</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENT DETAILS -->
+    <section class="section-container text-center">
+      <div class="glass-card event-details-card">
+        <i data-lucide="map-pin" class="icon-header"></i>
+        <h2 class="section-heading">Waktu & Tempat</h2>
+        
+        <p id="display-date" class="event-date">Sabtu, 15 Agustus 2026</p>
+        <p id="display-time" class="event-time">Pukul 08:00 WIB - Selesai</p>
+        
+        <div class="venue-box">
+          <span id="display-venue" class="venue-name">Grand Ballroom Masjid Raya</span>
+          <span id="display-address" class="venue-address">Jl. Ahmad Yani No. 123, Pusat Kota, Jakarta</span>
+        </div>
+
+        <div>
+          <a href="https://maps.google.com" target="_blank" class="btn-secondary">
+            <i data-lucide="navigation"></i>
+            <span>Buka Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAKERS SECTION -->
+    <section class="section-container">
+      <div class="section-header">
+        <h2 class="section-heading">Penceramah Utama</h2>
+        <div class="heading-line"></div>
+      </div>
+
+      <div class="speakers-grid">
+        <!-- Speaker 1 -->
+        <div class="glass-card speaker-card">
+          <img id="sp1-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400" alt="Speaker 1" class="speaker-img" />
+          <div class="speaker-info">
+            <span class="speaker-tag">Penceramah 1</span>
+            <h3 id="sp1-name" class="speaker-name">KH. Dr. Muhammad Syarif, M.A.</h3>
+            <p id="sp1-topic" class="speaker-topic">
+              "Merawat Silaturahmi di Era Digital"
+            </p>
+          </div>
+        </div>
+
+        <!-- Speaker 2 -->
+        <div class="glass-card speaker-card">
+          <img id="sp2-img" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400" alt="Speaker 2" class="speaker-img" />
+          <div class="speaker-info">
+            <span class="speaker-tag">Penceramah 2</span>
+            <h3 id="sp2-name" class="speaker-name">Ustadzah Hj. Nurul Hidayah, Lc.</h3>
+            <p id="sp2-topic" class="speaker-topic">
+              "Membangun Keluarga Rabbani Berbasis Keteladanan"
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP & GUESTBOOK SECTION -->
+    <section class="section-container">
+      <div class="interactive-grid">
+        <!-- RSVP Form -->
+        <div class="glass-card form-box">
+          <div class="form-header">
+            <i data-lucide="user-check" class="icon-amber"></i>
+            <h3>Konfirmasi Kehadiran (RSVP)</h3>
+          </div>
+          
+          <form id="rsvp-form" class="app-form">
+            <div class="form-group">
+              <label>Nama Lengkap</label>
+              <input type="text" required placeholder="Contoh: H. Ahmad Subagja" />
+            </div>
+            <div class="form-group">
+              <label>Nomor WhatsApp</label>
+              <input type="tel" required placeholder="0812xxxxxxx" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Jumlah Tamu</label>
+                <select>
+                  <option>1 Orang</option>
+                  <option>2 Orang</option>
+                  <option>3 Orang</option>
+                  <option>4+ Orang</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Status</label>
+                <select>
+                  <option>Hadir</option>
+                  <option>Ragu-ragu</option>
+                  <option>Halangan</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn-primary full-width">Kirim Konfirmasi</button>
+          </form>
+
+          <div id="rsvp-success" class="rsvp-success hidden">
+            <i data-lucide="check-circle-2" class="icon-success"></i>
+            <p class="success-title">Terima Kasih!</p>
+            <p class="success-desc">Konfirmasi kehadiran Anda telah tersimpan.</p>
+          </div>
+        </div>
+
+        <!-- Guestbook Wishes -->
+        <div class="glass-card form-box">
+          <div class="form-header">
+            <i data-lucide="heart" class="icon-amber"></i>
+            <h3>Buku Tamu & Doa</h3>
+          </div>
+
+          <form id="wish-form" class="app-form">
+            <input id="input-wish-name" type="text" placeholder="Nama Anda" required />
+            <textarea id="input-wish-text" rows="2" placeholder="Tuliskan ucapan atau doa..." required></textarea>
+            <button type="submit" class="btn-secondary full-width">Kirim Ucapan</button>
+          </form>
+
+          <div id="wishes-list" class="wishes-scroll-list">
+            <div class="wish-item">
+              <div class="wish-header">
+                <span class="wish-author">H. Rahmat & Keluarga</span>
+                <span class="wish-time">2 jam lalu</span>
+              </div>
+              <p class="wish-text">"Insya Allah kami hadir. Semoga acara berjalan lancar dan penuh keberkahan."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+      <p class="footer-thanks">Jazakumullah Khairan Katsiran</p>
+      <p class="footer-copy>© 2026 Digital Islamic Event Invitation</p>
+    </footer>
+  </div>
+
+  <!-- VISUAL CMS DRAWER (MODAL) -->
+  <div id="cms-drawer" class="cms-modal hidden">
+    <div class="cms-drawer-content">
+      
+      <div class="cms-header">
+        <div class="cms-title">
+          <i data-lucide="sliders"></i>
+          <span>Visual CMS Editor</span>
+        </div>
+        <button id="btn-close-cms" class="btn-close">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="cms-body">
+        
+        <!-- Hero Section CMS -->
+        <div class="cms-group">
+          <h4 class="cms-group-title">Teks Utama (Hero)</h4>
+          <div class="form-group">
+            <label>Judul Acara</label>
+            <input type="text" id="edit-title" value="HALAL BIHALAL & PENGAJIAN AKBAR" />
+          </div>
+          <div class="form-group">
+            <label>Sub-Judul</label>
+            <input type="text" id="edit-subtitle" value="Menjalin Silaturahmi, Mempererat Ukhuwah Islamiyah Menggapai Ridho Illahi" />
+          </div>
+        </div>
+
+        <!-- Event Details CMS -->
+        <div class="cms-group">
+          <h4 class="cms-group-title">Detail Acara</h4>
+          <div class="form-group">
+            <label>Tanggal</label>
+            <input type="text" id="edit-date" value="Sabtu, 15 Agustus 2026" />
+          </div>
+          <div class="form-group">
+            <label>Lokasi Gedung</label>
+            <input type="text" id="edit-venue" value="Grand Ballroom Masjid Raya" />
+          </div>
+        </div>
+
+        <!-- Speakers CMS -->
+        <div class="cms-group">
+          <h4 class="cms-group-title">Penceramah</h4>
+          <div class="form-group">
+            <label>Nama Penceramah 1</label>
+            <input type="text" id="edit-sp1-name" value="KH. Dr. Muhammad Syarif, M.A." />
+          </div>
+          <div class="form-group">
+            <label>Nama Penceramah 2</label>
+            <input type="text" id="edit-sp2-name" value="Ustadzah Hj. Nurul Hidayah, Lc." />
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cms-footer">
+        <p>Semua perubahan langsung diperbarui secara real-time.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- External Script -->
+  <script src="script.js"></script>
+</body>
+        </html>
